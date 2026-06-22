@@ -1,0 +1,32 @@
+# Cocos编译输出目录
+proj.win32/Debug.win32/
+proj.win32/Release.win32/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.log
+
+# 引擎源码（体积巨大，不上传，如需备份可删除这行）
+cocos2d/
+
+# 其他平台工程缓存
+proj.android/build/
+proj.ios_mac/build/
+proj.linux/build/
+
+# VS工程缓存
+.vs/
+*.suo
+*.user
+*.sln.old
+
+# 资源素材（图片/音乐体积大，不想上传就保留这行，需要上传则删除）
+Resources/
+res/
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
